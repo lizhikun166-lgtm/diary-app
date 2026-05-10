@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>极简日记</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>极简日记</h1>
+            <p class="subtitle">每天记录一点点</p>
+        </header>
+
+        <!-- 写日记区域 -->
+        <section class="write-section">
+            <div class="emotion-bar">
+                <span class="label">心情：</span>
+                <div class="emotion-presets">
+                    <button class="emotion-btn" data-emotion="开心">😊 开心</button>
+                    <button class="emotion-btn" data-emotion="平静">😌 平静</button>
+                    <button class="emotion-btn" data-emotion="焦虑">😰 焦虑</button>
+                    <button class="emotion-btn" data-emotion="愤怒">😠 愤怒</button>
+                    <button class="emotion-btn" data-emotion="疲惫">😴 疲惫</button>
+                    <button class="emotion-btn" data-emotion="兴奋">🤩 兴奋</button>
+                </div>
+                <input type="text" id="custom-emotion" placeholder="自定义心情..." maxlength="10">
+            </div>
+
+            <div class="tag-bar">
+                <span class="label">标签：</span>
+                <input type="text" id="tags-input" placeholder="输入标签，用空格分隔...">
+            </div>
+
+            <textarea id="diary-content" placeholder="今天发生了什么？写下来吧..." rows="8"></textarea>
+
+            <button id="save-btn" class="save-btn">保存日记</button>
+        </section>
+
+        <!-- 搜索区域 -->
+        <section class="search-section">
+            <input type="text" id="search-input" placeholder="搜索日记内容、标签或心情...">
+        </section>
+
+        <!-- 日记列表 -->
+        <section class="entries-section">
+            <h2>历史日记</h2>
+            <div id="entries-list"></div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
